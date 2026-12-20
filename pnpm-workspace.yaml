@@ -3,3 +3,7 @@ minimumReleaseAge: 360
 trustPolicy: no-downgrade
 
 pmOnFail: ignore
+
+permissions:
+  tsdown:
+    skills: true
